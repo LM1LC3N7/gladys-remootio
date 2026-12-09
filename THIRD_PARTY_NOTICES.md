@@ -36,8 +36,7 @@ repository (the same license). aioremootio ships no NOTICE file.
 specifications, commit d5f3cdd). The protocol is implemented from its
 description; the worked example of its chapters 7 and 11 (example keys,
 challenge, QUERY and answer of a real device) is used as test vectors in
-`test/crypto.test.js`. Remootio is a trademark of its owner; this integration
-is not affiliated with it.
+`test/crypto.test.js`.
 
 ## LM1LC3N7/gladys-bang-olufsen, gladys-opengarage, gladys-iskra
 
@@ -45,3 +44,5 @@ is not affiliated with it.
 (from gladys-ikea through gladys-opengarage), the release tooling and the
 virtual timers of the tests (from gladys-iskra) come from integrations of the
 same author, under the Apache License 2.0 of this repository.
+
+Remootio and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by the owner of Remootio.

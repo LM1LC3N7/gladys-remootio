@@ -173,3 +173,4 @@ up to date at the end of every milestone.
 - getConfig() failing at a (re)connection to Gladys: asked again after 5 s,
   15 s, 30 s, then every minute, with a status.
 - Units: none (binary and buttons).
+- No logo (2026-12-09): remootio.com answers 403 'Verifying your connection' (anti-bot, page unreadable, not bypassed); no logo, no owner read (fallback 'their respective owner'). Replaces the old one-line trademark sentence of THIRD_PARTY_NOTICES.md.

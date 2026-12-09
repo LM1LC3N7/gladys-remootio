@@ -135,3 +135,5 @@ configurée), ou un état qui n'a pas pu être relu, est signalé dans le statut
 - Le protocole n'a pas de valeur aléatoire du client : quelqu'un qui enregistre le réseau local peut rejouer
   une session entière ; ce n'est pas corrigeable côté Gladys.
 - La sortie secondaire (« free relay output » du Remootio 2) n'est pas utilisée.
+
+Remootio et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec le titulaire de Remootio ni approuvée par lui.

@@ -74,3 +74,5 @@ virtual clock; `test/realclock.test.js` runs on the real clock, sped up.
 
 Apache-2.0 (see `LICENSE`). Ported knowledge: see `THIRD_PARTY_NOTICES.md`
 (aioremootio, Apache-2.0, and the official Remootio API documentation).
+
+Remootio and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by the owner of Remootio.

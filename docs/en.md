@@ -128,3 +128,5 @@ configured), or a state that could not be read, is said in the status.
 - The protocol has no random value from the client: someone recording the local network can replay a whole
   session; this cannot be fixed on the Gladys side.
 - The secondary output ("free relay output" of the Remootio 2) is not used.
+
+Remootio and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by the owner of Remootio.
