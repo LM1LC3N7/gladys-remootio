@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-09
+
 ### Changed
 
 - Trademark notice: Remootio and its logo are trademarks of their respective owner
@@ -60,7 +62,8 @@ the notes of the version's GitHub Release.
   "Check the Remootio devices" succeeds; another Remootio at the address is
   said as such.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-remootio/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-remootio/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/LM1LC3N7/gladys-remootio/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-remootio/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-remootio/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-remootio/compare/v0.1.1...v0.1.2
